@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Carpeta donde react-native-fs descargará el APK (DocumentDirectory) -->
+    <files-path name="apk_updates" path="." />
+    <cache-path name="apk_cache" path="." />
+    <external-files-path name="external_files" path="." />
+</paths>

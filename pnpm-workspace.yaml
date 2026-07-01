@@ -1,0 +1,6 @@
+# pnpm-workspace.yaml
+packages:
+  - '.'
+allowBuilds:
+  '@google/genai': true
+  protobufjs: false
